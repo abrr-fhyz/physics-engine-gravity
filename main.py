@@ -4,6 +4,8 @@ from util.object import Obj
 from util.engine import Engine
 from util.visualizer import Visualizer
 
+from threeJS.webServer import run_server
+
 # 3 Bodies in Space
 
 engine = Engine(g_const=6.6743, t=0.01)
@@ -16,3 +18,5 @@ engine.addObject(obj3)
 
 viz = Visualizer(engine, trail_length=300, dim=10, grid = False)
 viz.run(frames=1000, interval=50)
+
+run_server(engine, port = 5000)

@@ -2,13 +2,14 @@ import numpy as np
 from collections import deque
 
 class Obj:
-	def __init__(self, p, m = 1, r = 0.5, v = np.array([0.0, 0.0, 0.0]), color='red'):
+	def __init__(self, p, m = 1, r = 0.5, v = np.array([0.0, 0.0, 0.0]), color='red', objectName = None):
 		self.mass = m
 		self.position = p
 		self.velocity = v
 		self.radius = r
 		self.force = np.array([0.0, 0.0, 0.0])
 		self.color = color
+		self.name = objectName
 		self.isBlackHole = False
 		self.threshold = 15
 		self.previousCollisions = deque(maxlen = self.threshold * 2)
