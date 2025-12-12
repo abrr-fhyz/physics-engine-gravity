@@ -24,7 +24,7 @@ obj4_1 = Obj(np.array([149984.4, 0.0, 0.0]), m= 7.3476e16, r=1.737, v=np.array([
 obj5 = Obj(np.array([219810.0, 0.0, 0.0]), m= 6.39e17, r=3.389, v=np.array([0.0, 24.07e9, 0.0]), color='red', objectName="Mars")
 obj5_1 = Obj(np.array([219819.375, 0.0, 0.0]), m= 1.072e10, r=0.0113, v=np.array([0.0, 26.21e9, 0.0]), color='white', objectName="Phobos")
 obj5_2 = Obj(np.array([219833.46, 0.0, 0.0]), m= 1.5e9, r=0.0062, v=np.array([0.0, 25.42e9, 0.0]), color='white', objectName="Deimos")
-obj6 = Obj(np.array([413000, 0.0, 0.0]), m= 9.38e14, r=0.473, v=np.array[(0.0, 17.9e9, 0.0)], color='white', objectName="Ceres")
+obj6 = Obj(np.array([413000, 0.0, 0.0]), m= 9.38e14, r=0.473, v=np.array([0.0, 17.9e9, 0.0]), color='white', objectName="Ceres")
 engine.addObject(obj1)
 engine.addObject(obj2)
 engine.addObject(obj3)

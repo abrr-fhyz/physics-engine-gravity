@@ -16,7 +16,7 @@ engine.addObject(obj1)
 engine.addObject(obj2)
 engine.addObject(obj3)
 
-viz = Visualizer(engine, trail_length=300, dim=10, grid = False)
+viz = Visualizer(engine, trail_length=400, dim=10, grid = False)
 viz.run(frames=1000, interval=50)
 
-run_server(engine, port = 5000)
+#run_server(engine, port = 5000)

@@ -22,7 +22,7 @@ obj3 = Obj(np.array([108340.0, 0.0, 0.0]), m=4.867e18, r=60.51, v=np.array([0.0,
 obj4 = Obj(np.array([149600.0, 0.0, 0.0]), m= 5.9722e18, r=63.57, v=np.array([0.0, 29.8e9, 0.0]), color='#add8e6')
 obj4_1 = Obj(np.array([149984.4, 0.0, 0.0]), m= 7.3476e16, r=17.37, v=np.array([0.0, 30.8201e9, 0.0]), color='white')
 obj5 = Obj(np.array([219810.0, 0.0, 0.0]), m= 6.39e17, r=33.89, v=np.array([0.0, 24.07e9, 0.0]), color='orange')
-obj6 = Obj(np.array([413000, 0.0, 0.0]), m= 9.38e14, r=4.73, v=np.array[(0.0, 17.9e9, 0.0)], color='white')
+obj6 = Obj(np.array([413000, 0.0, 0.0]), m= 9.38e14, r=4.73, v=np.array([0.0, 17.9e9, 0.0]), color='white')
 engine.addObject(obj1)
 engine.addObject(obj2)
 engine.addObject(obj3)

@@ -122,6 +122,10 @@ def set_engine(eng):
 def index():
     return send_from_directory(os.path.dirname(__file__), 'index.html')
 
+@app.route('/styles.css')
+def css():
+    return send_from_directory(os.path.dirname(__file__), 'styles.css')
+
 def run_server(eng, host='0.0.0.0', port=5000, debug=False):
     set_engine(eng)
     print(f"\nStarting web visualizer at http://localhost:{port}")

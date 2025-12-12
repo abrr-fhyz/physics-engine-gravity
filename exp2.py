@@ -2,6 +2,7 @@ import numpy as np
 from util.object import Obj
 from util.engine import Engine
 from util.visualizer import Visualizer
+from threeJS.webServer import run_server
 
 #Star System with Two Planets
 engine = Engine(g_const=0.66743, t=0.01)
@@ -12,5 +13,7 @@ engine.addObject(obj1)
 engine.addObject(obj2)
 engine.addObject(obj3)
 
-viz = Visualizer(engine, trail_length=1000, dim=30, update=False, speedup=3, sphere_resolution=20)
-viz.run(frames=1000, interval=50)
+#viz = Visualizer(engine, trail_length=1000, dim=30, update=False, speedup=3, sphere_resolution=20)
+#viz.run(frames=1000, interval=50)
+
+run_server(engine)
